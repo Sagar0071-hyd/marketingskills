@@ -92,6 +92,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | contentful | Headless CMS | ✓ | - | ✓ | ✓ | [contentful.md](integrations/contentful.md) |
 | strapi | Headless CMS | ✓ | - | ✓ | ✓ | [strapi.md](integrations/strapi.md) |
 | composio | Integration Layer | ✓ | ✓ | ✓ | ✓ | [composio.md](integrations/composio.md) |
+| kronos | Financial AI | - | - | - | ✓ | [kronos.md](integrations/kronos.md) |
 
 ---
 
@@ -382,6 +383,16 @@ AI-powered content generation and optimization platforms.
 | **airops** | AI content workflows, SEO content | Flow-based automation |
 
 **Agent recommendation**: AirOps for building AI content workflows that generate SEO-optimized content at scale.
+
+### Financial AI
+
+Foundation models for financial market prediction and candlestick analysis.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **kronos** | K-line prediction, market forecasting | 45+ global exchanges; Python SDK |
+
+**Agent recommendation**: Kronos for predicting financial market candlestick patterns. Useful for market timing, budget forecasting, and modeling financial trends tied to marketing decisions.
 
 ### Partner Ecosystem
 
