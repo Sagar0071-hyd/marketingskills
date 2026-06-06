@@ -78,6 +78,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | rb2b | Visitor Identification | ✓ | - | - | - | [rb2b.md](integrations/rb2b.md) |
 | gong | Revenue Intelligence | ✓ | - | - | - | [gong.md](integrations/gong.md) |
 | airops | AI Content | ✓ | - | [✓](clis/airops.js) | - | [airops.md](integrations/airops.md) |
+| pletor | AI Creative | ✓ | ✓ | - | - | [pletor.md](integrations/pletor.md) |
 | buffer | Social | ✓ | - | [✓](clis/buffer.js) | - | [buffer.md](integrations/buffer.md) |
 | wistia | Video | ✓ | - | [✓](clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
 | trustpilot | Reviews | ✓ | - | [✓](clis/trustpilot.js) | - | [trustpilot.md](integrations/trustpilot.md) |
@@ -383,6 +384,16 @@ AI-powered content generation and optimization platforms.
 
 **Agent recommendation**: AirOps for building AI content workflows that generate SEO-optimized content at scale.
 
+### AI Creative
+
+AI-powered visual creative platforms for generating on-brand images, videos, and ad creatives at scale.
+
+| Tool | Best For | MCP Available |
+|------|----------|:-------------:|
+| **pletor** | Visual marketing automation, brand-consistent ad assets | ✓ |
+
+**Agent recommendation**: Pletor for building custom creative agents that generate on-brand images, videos, and ad creatives at scale. Use when you need to automate visual content production while maintaining brand consistency. Pairs well with Meta Ads and Google Ads for performance-informed creative iteration.
+
 ### Partner Ecosystem
 
 Partner data sharing, co-sell, and ecosystem management.
@@ -464,6 +475,7 @@ These tools have Model Context Protocol servers available, enabling direct agent
 - **outreach** - Sales engagement sequences
 - **crossbeam** - Partner ecosystem data
 - **introw** - Partner relationship management
+- **pletor** - AI visual creative automation and brand asset generation
 
 To use MCP tools, ensure the appropriate MCP server is configured in your environment.
 
