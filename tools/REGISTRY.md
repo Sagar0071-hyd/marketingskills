@@ -78,6 +78,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | rb2b | Visitor Identification | ✓ | - | - | - | [rb2b.md](integrations/rb2b.md) |
 | gong | Revenue Intelligence | ✓ | - | - | - | [gong.md](integrations/gong.md) |
 | airops | AI Content | ✓ | - | [✓](clis/airops.js) | - | [airops.md](integrations/airops.md) |
+| higgsfield | AI Video/Image | ✓ | - | [✓](clis/higgsfield.js) | ✓ | [higgsfield.md](integrations/higgsfield.md) |
 | buffer | Social | ✓ | - | [✓](clis/buffer.js) | - | [buffer.md](integrations/buffer.md) |
 | wistia | Video | ✓ | - | [✓](clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
 | trustpilot | Reviews | ✓ | - | [✓](clis/trustpilot.js) | - | [trustpilot.md](integrations/trustpilot.md) |
@@ -260,13 +261,14 @@ Social media scheduling, management, and analytics.
 
 ### Video
 
-Video hosting, analytics, and engagement.
+Video hosting, analytics, engagement, and AI generation.
 
 | Tool | Best For | Notes |
 |------|----------|-------|
 | **wistia** | Video hosting, marketing analytics | Best for marketing video |
+| **higgsfield** | AI video/image generation, cinematic camera work | 30+ models, Soul ID, Marketing Studio |
 
-**Agent recommendation**: Wistia for marketing video hosting with analytics.
+**Agent recommendation**: Wistia for marketing video hosting with analytics. Higgsfield for AI-generated video ads with cinematic camera controls and brand character training.
 
 ### Data Enrichment
 
