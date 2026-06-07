@@ -92,6 +92,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 | contentful | Headless CMS | ✓ | - | ✓ | ✓ | [contentful.md](integrations/contentful.md) |
 | strapi | Headless CMS | ✓ | - | ✓ | ✓ | [strapi.md](integrations/strapi.md) |
 | composio | Integration Layer | ✓ | ✓ | ✓ | ✓ | [composio.md](integrations/composio.md) |
+| scrapegraph-ai | Web Scraping | ✓ | - | [✓](clis/scrapegraph-ai.js) | ✓ | [scrapegraph-ai.md](integrations/scrapegraph-ai.md) |
 
 ---
 
@@ -433,6 +434,16 @@ E-commerce platforms and content management systems.
 
 **Agent recommendation**: Shopify for e-commerce. Webflow for marketing sites. WordPress for blogs. For headless CMS: Sanity for developer-flexible content, Contentful for enterprise multi-locale, Strapi for self-hosted/budget-conscious. See [headless CMS guide](../skills/content-strategy/references/headless-cms.md) for selection criteria.
 
+### Web Scraping
+
+AI-powered web scraping for extracting structured data from any website using natural language prompts.
+
+| Tool | Best For | Notes |
+|------|----------|-------|
+| **scrapegraph-ai** | AI-driven structured extraction, competitor monitoring | Cloud API + Python SDK |
+
+**Agent recommendation**: ScrapeGraph AI for extracting structured data from competitor sites, review pages, directories, or any URL using a plain-English prompt — no XPath or CSS selectors needed. Pairs well with customer-research and competitor-alternatives skills.
+
 ---
 
 ## CLI Tools
@@ -500,3 +511,6 @@ Use Composio when you need MCP access to OAuth-heavy tools. Prefer native MCP se
 ### Running paid ads
 1. Read [google-ads.md](integrations/google-ads.md) for search campaigns
 2. Read [meta-ads.md](integrations/meta-ads.md) for social campaigns
+
+### Scraping competitor or market data
+1. Read [scrapegraph-ai.md](integrations/scrapegraph-ai.md) for AI-powered structured extraction
